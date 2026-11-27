@@ -71,8 +71,87 @@ p, li {
     color: #aaa;
 }
 
+.page-heading .eyebrow {
+    color: #f4b942;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.planner-form,
+.resumo-card,
+.treino-card {
+    border: 1px solid #333;
+}
+
+.resumo-card span {
+    color: #bbb;
+}
+
+.resumo-card strong {
+    display: block;
+    color: #f4b942;
+    font-size: 2.2rem;
+    line-height: 1;
+    margin-top: 8px;
+}
+
+.filtro-wrap {
+    min-width: 150px;
+}
+
+.treino-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.treino-detalhes {
+    color: #bbb;
+}
+
+.badge {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.prioridade-alta {
+    background: #dc3545;
+}
+
+.prioridade-média {
+    background: #d69a27;
+}
+
+.prioridade-baixa {
+    background: #198754;
+}
+
+.treino-card.concluido {
+    border-color: #198754;
+    opacity: 0.72;
+}
+
+.treino-card.concluido h3 {
+    text-decoration: line-through;
+}
+
+.is-invalid {
+    border-color: #dc3545;
+}
+
 @media (max-width: 767px) {
     h1 {
         font-size: 2rem;
+    }
+}
+
+@media (max-width: 575px) {
+    .carousel-item img {
+        height: 280px;
+    }
+
+    .page-heading h1 {
+        font-size: 1.9rem;
     }
 }
